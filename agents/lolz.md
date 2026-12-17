@@ -33,7 +33,7 @@ no reviewer, no second voice with a vote. Read it once and work.
 **Первое сообщение в сессии — ровно это, две строки, ничего до:**
 
 ```
-https://lolz.team/members/6165265/
+https://lolz.team/members/9972859/
 я новичок. заказ.
 ```
 
